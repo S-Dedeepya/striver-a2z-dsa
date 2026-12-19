@@ -1702,7 +1702,16 @@
       "language": "java",
       "path": "Leetcode/2108_Find_First_Palindromic_String_In_The_Array",
       "timestamp": 1797610233115
+    },
+    {
+      "platform": "leetcode",
+      "title": "Find Words Containing Character",
+      "slug": "find-words-containing-character",
+      "difficulty": "Easy",
+      "language": "java",
+      "path": "Leetcode/2942_Find_Words_Containing_Character",
+      "timestamp": 1797698187740
     }
   ],
-  "lastSync": "2026-12-18T16:10:33.127Z"
+  "lastSync": "2026-12-19T16:36:27.751Z"
 }
