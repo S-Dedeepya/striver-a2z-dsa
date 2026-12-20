@@ -1711,7 +1711,16 @@
       "language": "java",
       "path": "Leetcode/2942_Find_Words_Containing_Character",
       "timestamp": 1797698187740
+    },
+    {
+      "platform": "leetcode",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "difficulty": "Easy",
+      "language": "java",
+      "path": "Leetcode/0392_Is_Subsequence",
+      "timestamp": 1797788190126
     }
   ],
-  "lastSync": "2026-12-19T16:36:27.751Z"
+  "lastSync": "2026-12-20T17:36:30.150Z"
 }
