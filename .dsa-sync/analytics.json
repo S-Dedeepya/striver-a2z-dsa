@@ -1720,7 +1720,16 @@
       "language": "java",
       "path": "Leetcode/0392_Is_Subsequence",
       "timestamp": 1797788190126
+    },
+    {
+      "platform": "leetcode",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "language": "java",
+      "path": "Leetcode/0387_First_Unique_Character_In_A_String",
+      "timestamp": 1797874327594
     }
   ],
-  "lastSync": "2026-12-20T17:36:30.150Z"
+  "lastSync": "2026-12-21T17:32:07.600Z"
 }
