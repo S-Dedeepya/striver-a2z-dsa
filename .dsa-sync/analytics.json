@@ -1738,7 +1738,16 @@
       "language": "java",
       "path": "Leetcode/3545_Minimum_Deletions_For_At_Most_K_Distinct_Characters",
       "timestamp": 1797960703624
+    },
+    {
+      "platform": "leetcode",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "language": "java",
+      "path": "Leetcode/3884_First_Matching_Character_From_Both_Ends",
+      "timestamp": 1798044313676
     }
   ],
-  "lastSync": "2026-12-22T17:31:43.644Z"
+  "lastSync": "2026-12-23T16:45:13.685Z"
 }
